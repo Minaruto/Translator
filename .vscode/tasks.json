@@ -1,0 +1,25 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Run the app",
+      "detail": "Opens the app and updates it as the code changes",
+      "type": "shell",
+      "command": "npm",
+      "windows": { "command": "npm.cmd" },
+      "args": ["run", "tauri", "dev"],
+      "group": { "kind": "build", "isDefault": true },
+      "problemMatcher": []
+    },
+    {
+      "label": "Build the installer",
+      "detail": "Makes an installer in src-tauri/target/release/bundle/nsis",
+      "type": "shell",
+      "command": "npm",
+      "windows": { "command": "npm.cmd" },
+      "args": ["run", "tauri", "build"],
+      "group": "build",
+      "problemMatcher": []
+    }
+  ]
+}
